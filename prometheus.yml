@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'client-service'
+    static_configs:
+      - targets: ['192.168.1.36:8099']
+
+  - job_name: 'order-service'
+    static_configs:
+      - targets: ['192.168.1.36:8100']
+
+  - job_name: 'dispatch-service'
+    static_configs:
+      - targets: ['192.168.1.36:8110']
